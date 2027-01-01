@@ -1,0 +1,120 @@
+/* Global & Bingkai Layar Smartphone Android */
+body { 
+    background-color: #e9ecef; 
+    font-family: 'Segoe UI', sans-serif; 
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 15px 0;
+}
+
+.app-wrapper {
+    width: 100%;
+    max-width: 480px;
+    height: 880px;
+    background: #ffffff;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.content-area {
+    flex: 1;
+    overflow-y: auto;
+    padding-bottom: 16px;
+}
+
+.content-area::-webkit-scrollbar {
+    width: 4px;
+}
+
+.content-area::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+
+/* Header & Komponen Utama */
+.app-header, .top-bar { 
+    background-color: #0D5C75; 
+    color: white; 
+    padding: 16px; 
+}
+
+.gps-banner { 
+    background-color: #ffffff; 
+    border-radius: 12px; 
+    padding: 12px 15px; 
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08); 
+    margin-top: -10px; 
+}
+
+.btn-izinkan { 
+    background-color: #F6C85C; 
+    color: #1a1a1a; 
+    font-weight: 600; 
+    border-radius: 20px; 
+    border: none; 
+    padding: 5px 15px; 
+}
+
+/* Kartu & Tombol Aksi */
+.card-pantai { 
+    border: none; 
+    border-radius: 14px; 
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06); 
+    overflow: hidden; 
+}
+
+.card-pantai img { 
+    height: 105px; 
+    object-fit: cover; 
+    width: 100%; 
+}
+
+.btn-terapkan { 
+    background-color: #F6C85C; 
+    color: #1a1a1a; 
+    font-weight: bold; 
+    border-radius: 25px; 
+    padding: 13px; 
+    width: 100%; 
+    border: none; 
+}
+
+.btn-navigasi, .btn-gmaps { 
+    background: linear-gradient(90deg, #0D5C75, #1493A5); 
+    color: white; 
+    font-weight: bold; 
+    border-radius: 25px; 
+    padding: 12px; 
+    width: 100%; 
+    border: none; 
+    display: block; 
+    text-align: center; 
+    text-decoration: none; 
+}
+
+/* Bottom Navigation Bar */
+.bottom-nav { 
+    background: #ffffff; 
+    border-top: 1px solid #e0e0e0; 
+    width: 100%; 
+}
+
+.nav-item-link { 
+    text-decoration: none; 
+    color: #6c757d; 
+    font-size: 12px; 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    padding: 12px 0; 
+}
+
+.nav-item-link.active { 
+    color: #0D5C75; 
+    font-weight: bold; 
+}
